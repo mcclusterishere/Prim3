@@ -8,6 +8,8 @@
 
 ---
 
+**Delegated story technology:** [F6 Halo Globe fictional replay canon](technology/HALO-GLOBE-FICTIONAL-REPLAY-CANON.md) governs the physical Equity Uprise globe and authored archive interaction. It does not change the season timeline, succession, or existing workplace authority.
+
 ## 1. Series format
 
 PRIM3 is a **seven-season adult ensemble techno-thriller / infotainment series** framed across seven academic years.
